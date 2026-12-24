@@ -261,15 +261,15 @@
     const toWorld = (x, y, z) => new THREE.Vector3(x - CX, y, z - CZ);
 
     const STYLES = [
-      { id: '01', name: 'Urban Japandi', wall: '#eee3d3', accent: '#eee3d3', wood: '#c8a06b', pax: '#c8a06b', metal: '#2c2e2c', duvet: '#f3eee4', throw: '#737d64', pillow: '#9aa089', rug: '#d8c5a9', led: '#ffdca8', headboard: 'slat', art: 'wave', swatches: ['#eee3d3','#c69b63','#a6a995','#d8c4a7','#343633'] },
-      { id: '02', name: 'Scandi Japandi', wall: '#ebe7db', accent: '#b9c2a8', wood: '#d6b384', pax: '#f0eee8', metal: '#d2d1cb', duvet: '#f5f2ec', throw: '#a9b597', pillow: '#c2ccb3', rug: '#e5dccb', led: '#ffe5bd', headboard: 'solid', art: 'waves', swatches: ['#eae6d9','#b9c2a8','#d4ae7d','#e8dece','#4a4c47'] },
-      { id: '03', name: 'Warm Masculine', wall: '#b8a997', accent: '#3e4638', wood: '#704f36', pax: '#5f4430', metal: '#262725', duvet: '#524f49', throw: '#5e593f', pillow: '#ac7144', rug: '#6e6357', led: '#ffc875', headboard: 'solid', art: 'wave', swatches: ['#343b2e','#856244','#514e49','#b5a18b','#ac7144'] },
-      { id: '07', name: 'Indigo Tide', wall: '#ede2d0', accent: '#234257', wood: '#c49963', pax: '#c49963', metal: '#25292d', duvet: '#f2ede3', throw: '#2a4a63', pillow: '#7d97a7', rug: '#d6c6ad', led: '#ffdfa8', headboard: 'slat', art: 'wave', swatches: ['#234257','#839ba9','#ede2d0','#c39861','#272c30'] },
-      { id: '09', name: 'Orbit', wall: '#ecece6', accent: '#437d80', wood: '#e5e5df', pax: '#f0f0eb', metal: '#2b2e33', duvet: '#eeede8', throw: '#437d80', pillow: '#a4b04d', rug: '#b8b8b8', led: '#7ee6ef', headboard: 'upholstered', art: 'orbit', swatches: ['#437d80','#a4b04d','#a5a5a5','#f0f0eb','#303337'] },
-      { id: '05', name: 'Ember & Oak', wall: '#b8ab9a', accent: '#555747', wood: '#7c5b41', pax: '#6c4f38', metal: '#292725', duvet: '#9e9588', throw: '#663b47', pillow: '#4d4843', rug: '#9c8f7d', led: '#c59cff', headboard: 'solid', art: 'moon', swatches: ['#555747','#343930','#826044','#c8b8a2','#663b47'] },
-      { id: '06', name: 'Crimson & Walnut', wall: '#a89684', accent: '#363a31', wood: '#5b3a24', pax: '#533522', metal: '#232122', duvet: '#4e4b4c', throw: '#781e28', pillow: '#565c48', rug: '#5a534c', led: '#ff7066', headboard: 'solid', art: 'moon', swatches: ['#30352b','#593822','#373536','#998473','#781e28'] },
-      { id: '04', name: 'Shadow & Steel', wall: '#8f8b8e', accent: '#2f3036', wood: '#3b3c42', pax: '#44454a', metal: '#1d1e21', duvet: '#3a3b40', throw: '#5e3e69', pillow: '#753b49', headColor: '#35363c', rug: '#57565a', led: '#b47cff', headboard: 'upholstered', art: 'moon', swatches: ['#27272b','#64616b','#5e3e69','#753b49','#bfb5aa'] },
-      { id: '08', name: 'Wayfinder', wall: '#b8a48a', accent: '#424440', wood: '#6e4c32', pax: '#5e422e', metal: '#262726', duvet: '#5a5a57', throw: '#a46035', pillow: '#294a49', rug: '#6a655e', led: '#ffc875', headboard: 'upholstered', art: 'mountain', swatches: ['#424440','#a46035','#b8a48a','#294a49','#c0813c'] },
+      { id: '01', name: 'Urban Japandi', wall: '#efe4d4', accent: '#efe4d4', wood: '#c89e69', pax: '#c89e69', displayInner: '#c89e69', deskTop: '#c89e69', deskFrame: '#292b29', chair: '#252726', metal: '#292b29', duvet: '#f4efe6', throw: '#828b70', pillow: '#8e9779', headColor: '#c89e69', rug: '#d7c5ac', led: '#ffdca8', biasLed: '#ffd79a', headLed: false, monitorHex: '#4f7378', headboard: 'slat', art: 'wave', swatches: ['#eee3d3','#c69b63','#a6a995','#d8c4a7','#343633'] },
+      { id: '02', name: 'Scandi Japandi', wall: '#eee8dc', accent: '#b9c3ab', wood: '#d4ae7d', pax: '#ece7de', displayInner: '#d4ae7d', deskTop: '#d4ae7d', deskFrame: '#eceae4', chair: '#c8bfb3', metal: '#4a4c47', duvet: '#f6f3ee', throw: '#a5b093', pillow: '#9aa48a', headColor: '#d4ae7d', rug: '#e3d8c7', led: '#ffe7c0', biasLed: '#ffe7c0', headLed: false, monitorHex: '#6c8478', headboard: 'solid', art: 'waves', swatches: ['#eae6d9','#b9c2a8','#d4ae7d','#e8dece','#4a4c47'] },
+      { id: '03', name: 'Warm Masculine', wall: '#b7a38e', accent: '#394132', wood: '#6e4e34', pax: '#5b3e28', displayInner: '#4a3220', deskTop: '#5e422c', deskFrame: '#242523', chair: '#232321', metal: '#242523', duvet: '#47443f', throw: '#4c4e36', pillow: '#a86c3f', headColor: '#5b3e28', rug: '#62574c', led: '#ffc875', biasLed: '#ffba5e', headLed: true, monitorHex: '#6f5c49', headboard: 'solid', art: 'wave', swatches: ['#343b2e','#856244','#514e49','#b5a18b','#ac7144'] },
+      { id: '07', name: 'Indigo Tide', wall: '#efe4d2', accent: '#1c3c54', wood: '#c49860', pax: '#c49860', displayInner: '#b98d54', deskTop: '#c49860', deskFrame: '#25292d', chair: '#232629', metal: '#25292d', duvet: '#f3eee4', throw: '#1d3c57', pillow: '#6f8ba0', headColor: '#c49860', rug: '#d6c5ab', led: '#ffdfa8', biasLed: '#ffd694', headLed: false, monitorHex: '#2f5878', headboard: 'slat', art: 'wave', swatches: ['#234257','#839ba9','#ede2d0','#c39861','#272c30'] },
+      { id: '09', name: 'Orbit', wall: '#e8e7e1', accent: '#2d6c71', wood: '#e6e5df', pax: '#e2e1dc', displayInner: '#d8d7d2', deskTop: '#efeee9', deskFrame: '#292c30', chair: '#24272b', metal: '#292c30', duvet: '#efeee9', throw: '#386f72', pillow: '#a8ae47', headColor: '#747678', rug: '#a8a7a3', led: '#6be4ee', biasLed: '#58dce8', headLed: false, monitorHex: '#3f7679', headboard: 'upholstered', art: 'orbit', swatches: ['#437d80','#a4b04d','#a5a5a5','#f0f0eb','#303337'] },
+      { id: '05', name: 'Ember & Oak', wall: '#bcab97', accent: '#5d6146', wood: '#7b583d', pax: '#724d31', displayInner: '#5d3e28', deskTop: '#724d31', deskFrame: '#262422', chair: '#4b4947', metal: '#262422', duvet: '#b7a690', throw: '#65323e', pillow: '#43403c', headColor: '#724d31', rug: '#9c8c79', led: '#ffe1b8', biasLed: '#b88aff', headLed: false, monitorHex: '#5a5058', headboard: 'solid', art: 'ember', swatches: ['#555747','#343930','#826044','#c8b8a2','#663b47'] },
+      { id: '06', name: 'Crimson & Walnut', wall: '#a8937e', accent: '#262b21', wood: '#573620', pax: '#4c2e1c', displayInner: '#3f2516', deskTop: '#4f311d', deskFrame: '#222021', chair: '#201f20', metal: '#222021', duvet: '#3e3c3a', throw: '#6c141d', pillow: '#4c4e36', headColor: '#4c2e1c', rug: '#564f47', led: '#ffc999', biasLed: '#e04a5a', headLed: true, monitorHex: '#6b333a', headboard: 'solid', art: 'moon', swatches: ['#30352b','#593822','#373536','#998473','#781e28'] },
+      { id: '04', name: 'Shadow & Steel', wall: '#9b9598', accent: '#343438', wood: '#403f43', pax: '#3a383a', displayInner: '#2e2c2f', deskTop: '#3e3d42', deskFrame: '#1d1e21', chair: '#1d1e21', metal: '#1d1e21', duvet: '#3f3e42', throw: '#653c51', pillow: '#6d3040', headColor: '#403f43', rug: '#4c494d', led: '#c08dff', biasLed: '#b06cff', headLed: false, monitorHex: '#54406e', headboard: 'slat', art: 'moon', swatches: ['#27272b','#64616b','#5e3e69','#753b49','#bfb5aa'] },
+      { id: '08', name: 'Wayfinder', wall: '#b9a38b', accent: '#464741', wood: '#664126', pax: '#664126', displayInner: '#52341e', deskTop: '#664126', deskFrame: '#262726', chair: '#232423', metal: '#262726', duvet: '#4d4d4a', throw: '#9a5320', pillow: '#264949', headColor: '#9a5425', rug: '#7c7266', led: '#ffc875', biasLed: '#ffba5e', headLed: true, monitorHex: '#8d6440', headboard: 'upholstered', art: 'mountain', swatches: ['#424440','#a46035','#b8a48a','#294a49','#c0813c'] },
     ];
 
     const LAYOUTS = {
@@ -510,6 +510,13 @@
         ctx.beginPath(); ctx.arc(170, 132, 22, 0, Math.PI * 2); ctx.fill();
         ctx.fillStyle = kind === 'wave' ? '#58788c' : '#b4c2bc';
         ctx.beginPath(); ctx.moveTo(0, 260); ctx.quadraticCurveTo(110, 200, 256, 250); ctx.lineTo(256, 320); ctx.lineTo(0, 320); ctx.fill();
+      } else if (kind === 'ember') {
+        ctx.fillStyle = '#ddd3c4'; ctx.fillRect(0, 0, 256, 320);
+        ctx.fillStyle = '#b4483a'; ctx.beginPath(); ctx.arc(178, 86, 18, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = '#5e5e56';
+        ctx.beginPath(); ctx.moveTo(0, 260); ctx.lineTo(70, 148); ctx.lineTo(132, 205); ctx.lineTo(205, 132); ctx.lineTo(256, 220); ctx.lineTo(256, 320); ctx.lineTo(0, 320); ctx.fill();
+        ctx.fillStyle = '#363631';
+        ctx.beginPath(); ctx.moveTo(0, 320); ctx.lineTo(0, 240); ctx.lineTo(86, 198); ctx.lineTo(164, 246); ctx.lineTo(256, 210); ctx.lineTo(256, 320); ctx.fill();
       } else if (kind === 'moon') {
         const g = ctx.createLinearGradient(0, 0, 0, 320);
         g.addColorStop(0, '#1e1b22'); g.addColorStop(1, '#4d3238');
@@ -602,22 +609,28 @@
       ceiling: new THREE.MeshStandardMaterial({ color: '#f6f5f0', roughness: 0.96, side: THREE.DoubleSide }),
       trim: new THREE.MeshStandardMaterial({ color: '#f8f7f3', roughness: 0.48 }),
       brownDoor: new THREE.MeshStandardMaterial({ color: '#7a4d2f', map: woodMap, bumpMap: woodMap, bumpScale: 0.15, roughness: 0.52 }),
-      wood: new THREE.MeshStandardMaterial({ color: '#c8a06b', map: woodMap, bumpMap: woodMap, bumpScale: 0.16, roughness: 0.56 }),
-      pax: new THREE.MeshStandardMaterial({ color: '#c8a06b', map: woodMap, bumpMap: woodMap, bumpScale: 0.14, roughness: 0.54 }),
-      metal: new THREE.MeshStandardMaterial({ color: '#2c2e2c', roughness: 0.34, metalness: 0.58 }),
-      duvet: new THREE.MeshStandardMaterial({ color: '#f3eee4', map: fabricMap, bumpMap: fabricMap, bumpScale: 0.18, roughness: 0.92 }),
-      throw: new THREE.MeshStandardMaterial({ color: '#737d64', map: knitMap, bumpMap: knitMap, bumpScale: 0.35, roughness: 0.96 }),
-      pillow: new THREE.MeshStandardMaterial({ color: '#9aa089', map: fabricMap, bumpMap: fabricMap, bumpScale: 0.22, roughness: 0.92 }),
-      rug: new THREE.MeshStandardMaterial({ color: '#d8c5a9', map: rugMap, bumpMap: rugMap, bumpScale: 0.32, roughness: 0.98 }),
+      wood: new THREE.MeshStandardMaterial({ color: '#c89e69', map: woodMap, bumpMap: woodMap, bumpScale: 0.16, roughness: 0.56 }),
+      pax: new THREE.MeshStandardMaterial({ color: '#c89e69', map: woodMap, bumpMap: woodMap, bumpScale: 0.14, roughness: 0.54 }),
+      displayInner: new THREE.MeshStandardMaterial({ color: '#c89e69', map: woodMap, bumpMap: woodMap, bumpScale: 0.14, roughness: 0.58 }),
+      deskTop: new THREE.MeshStandardMaterial({ color: '#c89e69', map: woodMap, bumpMap: woodMap, bumpScale: 0.14, roughness: 0.54 }),
+      deskFrame: new THREE.MeshStandardMaterial({ color: '#292b29', roughness: 0.38, metalness: 0.45 }),
+      chair: new THREE.MeshStandardMaterial({ color: '#252726', map: fabricMap, bumpMap: fabricMap, bumpScale: 0.12, roughness: 0.78 }),
+      metal: new THREE.MeshStandardMaterial({ color: '#292b29', roughness: 0.34, metalness: 0.58 }),
+      duvet: new THREE.MeshStandardMaterial({ color: '#f4efe6', map: fabricMap, bumpMap: fabricMap, bumpScale: 0.18, roughness: 0.92 }),
+      throw: new THREE.MeshStandardMaterial({ color: '#828b70', map: knitMap, bumpMap: knitMap, bumpScale: 0.35, roughness: 0.96 }),
+      pillow: new THREE.MeshStandardMaterial({ color: '#8e9779', map: fabricMap, bumpMap: fabricMap, bumpScale: 0.22, roughness: 0.92 }),
+      rug: new THREE.MeshStandardMaterial({ color: '#d7c5ac', map: rugMap, bumpMap: rugMap, bumpScale: 0.32, roughness: 0.98 }),
       pegboard: new THREE.MeshStandardMaterial({ map: pegTex, roughness: 0.85 }),
       glass: new THREE.MeshPhysicalMaterial({ color: '#eaf4f8', transparent: true, opacity: 0.22, roughness: 0.08, metalness: 0.1, reflectivity: 0.8, depthWrite: false }),
       led: new THREE.MeshBasicMaterial({ color: '#ffdca8' }),
+      biasLed: new THREE.MeshBasicMaterial({ color: '#ffd79a' }),
       lampGlow: new THREE.MeshStandardMaterial({ color: '#fff5e0', emissive: '#ffcf86', emissiveIntensity: 1.5, roughness: 0.55 }),
       windowSky: new THREE.MeshBasicMaterial({ color: '#c8e2f6' }),
       panelDoor: new THREE.MeshStandardMaterial({ color: '#f4f3ef', roughness: 0.5 }),
       panelWarn: new THREE.MeshBasicMaterial({ map: makeHazardHatch(), transparent: true, opacity: 0.9, side: THREE.DoubleSide, depthWrite: false }),
       panelLine: new THREE.LineBasicMaterial({ color: '#b57b14' }),
-      headboardMat: new THREE.MeshStandardMaterial({ color: '#9aa089', map: fabricMap, bumpMap: fabricMap, bumpScale: 0.22, roughness: 0.92 }),
+      headboardMat: new THREE.MeshStandardMaterial({ color: '#9aa089', map: fabricMap, bumpMap: fabricMap, bumpScale: 0.22, roughness: 0.85 }),
+      headboardWood: new THREE.MeshStandardMaterial({ color: '#c89e69', map: woodMap, bumpMap: woodMap, bumpScale: 0.16, roughness: 0.56 }),
       screen: new THREE.MeshStandardMaterial({ map: makeMonitorTexture('#4a727a'), emissiveMap: makeMonitorTexture('#4a727a'), emissive: '#ffffff', emissiveIntensity: 0.55, roughness: 0.2 }),
       art: new THREE.MeshStandardMaterial({ map: makeArtTexture('wave'), roughness: 0.72 }),
       plant: new THREE.MeshStandardMaterial({ color: '#58704e', roughness: 0.78 }),
@@ -882,20 +895,28 @@
       rbox(12.5, 5.0, (d - 10) / 2 - 1.5, x + 4.0, 21.3, z + 4.5, 2.0, mats.duvet, g, { seg: 4 });
       rbox(12.5, 5.0, (d - 10) / 2 - 1.5, x + 4.0, 21.3, z + d / 2 + 1.2, 2.0, mats.duvet, g, { seg: 4 });
       rbox(6.5, 4.3, 20, x + 16.2, 21.4, z + (d - 20) / 2, 1.8, mats.pillow, g, { seg: 4 });
-      // Headboard (rounded RIONA-style slatted, solid, or upholstered!)
+      // Headboard (rounded RIONA-style slatted, solid, or upholstered — uses headColor!)
+      const hbMat = currentStyle().headboard === 'upholstered' ? mats.headboardMat : (currentStyle().headboard === 'slat' ? mats.headboardWood : mats.headboardWood);
       if (currentStyle().headboard === 'slat') {
-        rbox(2.4, 3.0, d, x + 0.2, 41, z, 1.0, mats.wood, g);
-        rbox(2.4, 11, d, x + 0.2, 11, z, 0.7, mats.wood, g);
-        rbox(2.4, 22, 2.8, x + 0.2, 21, z, 0.7, mats.wood, g);
-        rbox(2.4, 22, 2.8, x + 0.2, 21, z + d - 2.8, 0.7, mats.wood, g);
+        rbox(2.4, 3.0, d, x + 0.2, 41, z, 1.0, hbMat, g);
+        rbox(2.4, 11, d, x + 0.2, 11, z, 0.7, hbMat, g);
+        rbox(2.4, 22, 2.8, x + 0.2, 21, z, 0.7, hbMat, g);
+        rbox(2.4, 22, 2.8, x + 0.2, 21, z + d - 2.8, 0.7, hbMat, g);
         for (let i = 1; i <= 11; i++) {
           const sz = z + 2.8 + i * ((d - 5.6) / 12) - 0.7;
-          const slat = new THREE.Mesh(new THREE.CylinderGeometry(0.65, 0.65, 22, 12), mats.wood);
+          const slat = new THREE.Mesh(new THREE.CylinderGeometry(0.65, 0.65, 22, 12), hbMat);
           slat.position.copy(toWorld(x + 1.4, 31.5, sz)); slat.castShadow = true; g.add(slat);
         }
       } else {
-        rbox(3.2, 34, d, x + 0.2, 10, z, currentStyle().headboard === 'upholstered' ? 1.8 : 0.7,
-          currentStyle().headboard === 'upholstered' ? mats.headboardMat : mats.wood, g);
+        rbox(3.2, 34, d, x + 0.2, 10, z, currentStyle().headboard === 'upholstered' ? 1.8 : 0.7, hbMat, g);
+      }
+      // Subtle warm amber headboard backlight strip + wall-wash glow on Warm Masculine / Crimson & Walnut / Wayfinder
+      if (currentStyle().headLed && state.led) {
+        box(0.6, 0.9, d - 6, x + 0.1, 43.2, z + 3, mats.led, g, { cast: false });
+        const hbl = new THREE.PointLight(currentStyle().led, 380, 95, 1.6);
+        hbl.position.copy(toWorld(x + 2.8, 49, z + d / 2));
+        g.add(hbl);
+        ledPointLights.push(hbl);
       }
       furnitureGroup.add(g);
     }
@@ -916,12 +937,12 @@
       }
       const post = new THREE.Mesh(new THREE.CylinderGeometry(1.2, 1.5, 15, 14), mats.metal);
       post.position.y = 9.5; g.add(post);
-      // Rounded contoured seat + armrests + ergonomic tall backrest + headrest
-      const seat = new THREE.Mesh(new RoundedBoxGeometry(18, 3.4, 17, 3, 1.2), mats.metal);
+      // Rounded contoured seat + armrests + ergonomic tall backrest + headrest (style-matched chair color!)
+      const seat = new THREE.Mesh(new RoundedBoxGeometry(18, 3.4, 17, 3, 1.2), mats.chair);
       seat.position.set(0, 17.8, 0); seat.castShadow = true; g.add(seat);
-      const back = new THREE.Mesh(new RoundedBoxGeometry(3.2, 23, 15.5, 3, 1.2), mats.metal);
+      const back = new THREE.Mesh(new RoundedBoxGeometry(3.2, 23, 15.5, 3, 1.2), mats.chair);
       back.position.set(7.4, 29.5, 0); back.rotation.z = -0.12; back.castShadow = true; g.add(back);
-      const head = new THREE.Mesh(new RoundedBoxGeometry(3.2, 6, 9, 3, 1.3), mats.metal);
+      const head = new THREE.Mesh(new RoundedBoxGeometry(3.2, 6, 9, 3, 1.3), mats.chair);
       head.position.set(9.1, 42.5, 0); head.rotation.z = -0.08; head.castShadow = true; g.add(head);
       [-8.5, 8.5].forEach(az => {
         const stem = new THREE.Mesh(new THREE.BoxGeometry(1.5, 7, 1.5), mats.metal);
@@ -936,12 +957,12 @@
       const g = new THREE.Group();
       const { x, z, w, d, face } = cfg;
       addContactShadow(g, x - 2, z - 2, w + 4, d + 4);
-      rbox(w, 1.6, d, x, 28, z, 0.4, mats.wood, g);
-      // Steel loop legs
+      rbox(w, 1.6, d, x, 28, z, 0.4, mats.deskTop, g);
+      // Steel loop legs (white on Scandi Japandi, black on others!)
       [[z + 1.8], [z + d - 3.4]].forEach(([lz]) => {
-        box(w - 2, 1.4, 1.5, x + 1, 0, lz, mats.metal, g);
-        box(1.4, 28, 1.5, x + 1, 0, lz, mats.metal, g);
-        box(1.4, 28, 1.5, x + w - 2.4, 0, lz, mats.metal, g);
+        box(w - 2, 1.4, 1.5, x + 1, 0, lz, mats.deskFrame, g);
+        box(1.4, 28, 1.5, x + 1, 0, lz, mats.deskFrame, g);
+        box(1.4, 28, 1.5, x + w - 2.4, 0, lz, mats.deskFrame, g);
       });
       const west = face === 'west';
       const mX = west ? x + 5 : x + w - 6.5;
@@ -966,10 +987,10 @@
       // Small desk speaker + glowing warm globe lamp
       rbox(4.5, 6.2, 3.8, west ? x + 8 : x + w - 12.5, 29.6, west ? z + 48 : z + 3, 0.4, mats.metal, g);
       buildLamp(g, west ? x + 11 : x + w - 11, 29.6, west ? z + 51.5 : z + 51.5, 0.65);
-      // Floating oak shelf + LED strip + mini Gundam + small ceramic plant
+      // Floating shelf + style-matched LED/bias strip + mini Gundam + small ceramic plant
       const shX = west ? x : x + w - 9.5;
-      rbox(9.5, 1.5, 46, shX, 56, z + 4.5, 0.3, mats.wood, g);
-      box(0.8, 0.5, 44, west ? x + 1.2 : x + w - 2.0, 55.5, z + 5.5, mats.led, g, { cast: false });
+      rbox(9.5, 1.5, 46, shX, 56, z + 4.5, 0.3, mats.deskTop, g);
+      box(0.8, 0.5, 44, west ? x + 1.2 : x + w - 2.0, 55.5, z + 5.5, mats.biasLed, g, { cast: false });
       buildMiniGundam(g, shX + 4.8, 57.5, z + 23, 0.95, '#f2f2f0', '#b83c3c', '#2b4d7a');
       buildPlant(g, shX + 4.8, 57.5, z + 11, 0.78);
       // Ergonomic chair
@@ -1001,14 +1022,14 @@
       } else if (kind === 'display') {
         const thick = 1.4, alongX = face === 'north';
         if (alongX) {
-          box(w, h, thick, x, 0, z + d - thick, mats.pax, g);
+          box(w, h, thick, x, 0, z + d - thick, mats.displayInner, g);
           box(thick, h, d, x, 0, z, mats.pax, g);
           box(thick, h, d, x + w - thick, 0, z, mats.pax, g);
           box(w, thick, d, x, h - thick, z, mats.pax, g);
           box(w, 3.5, d, x, 0, z, mats.pax, g);
           for (let s = 1; s <= 4; s++) {
             const sy = 3.5 + s * 14.8;
-            box(w - 2.8, 0.6, d - 2.4, x + 1.4, sy, z + 0.8, mats.pax, g);
+            box(w - 2.8, 0.6, d - 2.4, x + 1.4, sy, z + 0.8, mats.displayInner, g);
             box(w - 4, 0.4, 0.7, x + 2, sy - 0.4, z + 1.4, mats.led, g, { cast: false });
             const cols = Math.max(1, Math.floor(w / 14));
             for (let c = 0; c < cols; c++) {
@@ -1030,14 +1051,14 @@
         } else {
           const backX = face === 'west' ? x + w - thick : x;
           const frontX = face === 'west' ? x - 0.1 : x + w - 0.6;
-          box(thick, h, d, backX, 0, z, mats.pax, g);
+          box(thick, h, d, backX, 0, z, mats.displayInner, g);
           box(w, h, thick, x, 0, z, mats.pax, g);
           box(w, h, thick, x, 0, z + d - thick, mats.pax, g);
           box(w, thick, d, x, h - thick, z, mats.pax, g);
           box(w, 3.5, d, x, 0, z, mats.pax, g);
           for (let s = 1; s <= 4; s++) {
             const sy = 3.5 + s * 14.8;
-            box(w - 2.4, 0.6, d - 2.8, x + 1.2, sy, z + 1.4, mats.pax, g);
+            box(w - 2.4, 0.6, d - 2.8, x + 1.2, sy, z + 1.4, mats.displayInner, g);
             box(0.7, 0.4, d - 4, face === 'west' ? x + 1.4 : x + w - 2.1, sy - 0.4, z + 2, mats.led, g, { cast: false });
             const cols = Math.max(2, Math.floor(d / 14));
             for (let c = 0; c < cols; c++) {
@@ -1083,11 +1104,18 @@
       const s = currentStyle();
       mats.wall.color.set(s.wall); mats.accentWall.color.set(s.accent);
       mats.wood.color.set(s.wood); mats.pax.color.set(s.pax);
+      mats.displayInner.color.set(s.displayInner || s.pax);
+      mats.deskTop.color.set(s.deskTop || s.wood);
+      mats.deskFrame.color.set(s.deskFrame || s.metal);
+      mats.chair.color.set(s.chair || '#252726');
       mats.metal.color.set(s.metal); mats.duvet.color.set(s.duvet);
       mats.throw.color.set(s.throw); mats.pillow.color.set(s.pillow);
       mats.headboardMat.color.set(s.headColor || s.pillow);
-      mats.rug.color.set(s.rug); mats.led.color.set(s.led);
-      const mt = makeMonitorTexture(s.accent === s.wall ? '#4a727a' : s.accent);
+      mats.headboardWood.color.set(s.headColor || s.wood);
+      mats.rug.color.set(s.rug);
+      mats.led.color.set(state.led ? s.led : '#6b6760');
+      mats.biasLed.color.set(state.led ? (s.biasLed || s.led) : '#6b6760');
+      const mt = makeMonitorTexture(s.monitorHex || '#4a727a');
       mats.screen.map = mt; mats.screen.emissiveMap = mt; mats.screen.needsUpdate = true;
       mats.art.map = makeArtTexture(s.art); mats.art.needsUpdate = true;
       ledPointLights.forEach(pl => { pl.color.set(s.led); pl.intensity = state.led ? 520 : 0; });
