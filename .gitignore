@@ -1,0 +1,7 @@
+# Keep personal room photos, local demo zips, and printable QR card out of the public repo
+pictures/
+mockups/
+*.zip
+qr-card.html
+qr-code.svg
+.DS_Store
